@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [What is Rust? ⛓](#What-is-Rust?-⛓)
+1. [What is Rust?](#What-is-Rust?-⛓)
 2. [Installing Rust on Windows](#Installing-Rust-on-Windows)
 3. [Cargo](#Cargo-Rusts-Package-Manager-and-Build-System)
 4. [Syntax and Variables](#Syntax-and-Variables)
