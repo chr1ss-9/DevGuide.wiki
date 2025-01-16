@@ -97,7 +97,7 @@ Cargo is a command-line tool that automates several aspects of the Rust developm
 ## Key Commands
 
 
-### 1. cargo new
+### cargo new
 
 This command creates a new Rust project with a default structure, including a `Cargo.toml` file for managing dependencies.
 
@@ -105,7 +105,7 @@ This command creates a new Rust project with a default structure, including a `C
 cargo new my_project
 ```
 
-### 2. cargo build
+### cargo build
 
 This command compiles your project. It checks for any changes in your code and rebuilds only the necessary parts, which speeds up the process during development.
 
@@ -119,7 +119,7 @@ To build the project in release mode (optimizing the code for performance):
 cargo build --release
 ```
 
-### 3. cargo run
+### cargo run
 
 Once your project is built, you can run the compiled code:
 
@@ -127,7 +127,7 @@ Once your project is built, you can run the compiled code:
 cargo run
 ```
 
-### 4. cargo test
+### cargo test
 
 Rust has built-in support for unit tests. The `cargo test` command runs the tests defined in your project.
 
@@ -138,7 +138,7 @@ cargo test
 
 This will search for functions marked with `#[test]` and run them automatically.
 
-### 5. cargo update
+### cargo update
 
 This command updates the dependencies of your project to the latest compatible versions specified in `Cargo.toml`.
 
@@ -146,7 +146,7 @@ This command updates the dependencies of your project to the latest compatible v
 cargo update
 ```
 
-### 6. **cargo clean**
+### **cargo clean**
 
 If you want to remove the compiled artifacts from your project (e.g., to free up space or force a rebuild), you can use the `cargo clean` command:
 
@@ -154,7 +154,7 @@ If you want to remove the compiled artifacts from your project (e.g., to free up
 cargo clean
 ```
 
-### 7. **cargo install**
+### **cargo install**
 
 This command is used to install Rust-based executables. For example, if you want to install a tool or utility written in Rust, you can use:
 
