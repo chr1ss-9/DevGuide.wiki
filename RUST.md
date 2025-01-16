@@ -584,5 +584,4 @@ fn main() {
 - Slices **do not own** the data they reference.
 - Slices are **immutable by default** unless explicitly declared mutable.
 
-Slices are a versatile tool in Rust, allowing you to efficiently work with portions of arrays, strings, and other collections. By borrowing rather than owning data, slices help keep Rust code safe and performant.
 ---
