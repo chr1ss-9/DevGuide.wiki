@@ -192,6 +192,145 @@ You can also use `cargo search` to search for crates:
 cargo search <crate_name>
 ```
 
+Cargo is a powerful tool that streamlines many aspects of Rust development, from managing dependencies to building and testing code. Mastering Cargo is essential for any serious Rust developer, as it simplifies many complex tasks and enhances productivity.
+
+Here's a draft for the "Syntax and Variables" page in the Rust wiki:
+
+---
+
+# Syntax and Variables
+
+## **Basic Syntax**
+
+### **Functions**
+
+In Rust, functions are declared using the `fn` keyword. The `main` function is the entry point for every Rust program.
+
+```rust
+fn main() {
+    println!("Hello, World!");
+}
+```
+
+### 2. **Comments**
+
+Comments in Rust start with `//` for single-line comments. Multi-line comments are wrapped with `/* */`.
+
+```rust
+// This is a single-line comment
+
+/*
+This is a
+multi-line comment
+*/
+```
+
+### 3. **Control Flow**
+
+Rust supports typical control flow constructs like `if`, `else`, and `loop`.
+
+```rust
+let number = 5;
+
+if number < 10 {
+    println!("The number is less than 10");
+} else {
+    println!("The number is 10 or greater");
+}
+```
+
+Rust also supports pattern matching using `match`, which is similar to switch statements in other languages but more powerful.
+
+```rust
+let number = 3;
+
+match number {
+    1 => println!("One"),
+    2 => println!("Two"),
+    _ => println!("Other"),  // _ is a catch-all pattern
+}
+```
+
+## Variables in Rust
+
+Rust has a strong focus on memory safety and ownership, and variables are a key part of this.
+
+### Immutable Variables (Default)
+
+By default, variables in Rust are **immutable**. This means once a value is assigned to a variable, it cannot be changed.
+
+```rust
+let x = 5;  // Immutable variable
+println!("The value of x is: {}", x);
+
+// Uncommenting the following line would cause an error:
+// x = 10;
+```
+
+### 2. Mutable Variables
+
+To make a variable mutable, use the `mut` keyword.
+
+```rust
+let mut y = 10;  // Mutable variable
+println!("The initial value of y is: {}", y);
+
+y = 20;  // Changing the value
+println!("The new value of y is: {}", y);
+```
+
+### Data Types and Type Inference
+
+Rust is statically typed, but it has powerful **type inference**. This means that in most cases, you don’t need to explicitly specify the type of a variable—Rust can figure it out.
+
+```rust
+let z = 3.5;  // Rust infers that z is of type f64 (floating-point)
+let name = "Rust";  // Rust infers name as &str (string slice)
+```
+
+You can also explicitly specify the type if needed:
+
+```rust
+let a: i32 = 42;  // Explicitly specifying the type
+let b: f64 = 3.14;
+```
+
+Rust provides several basic data types, including:
+
+- **Integers:** `i8`, `i16`, `i32`, `i64`, `i128` (signed) and `u8`, `u16`, `u32`, `u64`, `u128` (unsigned)
+- **Floating-point numbers:** `f32`, `f64`
+- **Boolean:** `bool` (true or false)
+- **Characters:** `char` (a single Unicode character)
+- **Strings:** `String` (owned) and `&str` (string slice)
+
+### Shadowing
+
+Rust allows **shadowing** of variables, meaning you can reuse the name of a variable, which can be useful for transforming values. Shadowing works with both mutable and immutable variables.
+
+Example:
+
+```rust
+let x = 5;  // Immutable variable
+let x = x + 1;  // Shadowing with a new value
+let x = x * 2;  // Further shadowing
+
+println!("The value of x is: {}", x);  // Prints 12
+```
+
+Shadowing is different from mutability because it doesn't modify the original variable—it creates a new one in the same spot.
+
+### 5. **Constants
+
+In addition to variables, Rust allows you to define constants using the `const` keyword. Constants must have an explicit type, and their values must be determined at compile time.
+
+```rust
+const MAX_POINTS: u32 = 100_000;
+
+println!("The maximum points are: {}", MAX_POINTS);
+```
+
+Constants are always immutable and typically written in uppercase letters with underscores for readability.
+
 ## Conclusion
 
-Cargo is a powerful tool that streamlines many aspects of Rust development, from managing dependencies to building and testing code. Mastering Cargo is essential for any serious Rust developer, as it simplifies many complex tasks and enhances productivity.
+Rust’s syntax and variable system provide a balance of flexibility and safety. By leveraging its powerful type system and memory management model, you can write efficient and reliable code. Understanding the basics of variables—such as mutability, data types, and shadowing—is a key step toward becoming proficient in Rust.
