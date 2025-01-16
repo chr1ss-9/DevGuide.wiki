@@ -77,3 +77,121 @@ This should output the installed version of Rust, confirming that the installati
   ```bash
   Hello, World!
   ```
+Here's a draft for the "Cargo" page, explaining what Cargo is and how to use it in Rust:
+
+---
+
+# Cargo: Rust's Package Manager and Build System
+
+Cargo is the official package manager and build system for Rust. It simplifies the process of managing Rust projects, handling dependencies, compiling code, and running tests. 
+
+## What is Cargo?
+
+Cargo is a command-line tool that automates several aspects of the Rust development process:
+
+- **Dependency Management:** Cargo makes it easy to add external libraries (called "crates") to your project.
+- **Build and Compilation:** Cargo compiles your Rust code, automatically managing compilation dependencies.
+- **Testing and Documentation:** Cargo supports running tests and generating documentation for your code.
+- **Project Initialization:** Cargo helps you create new Rust projects with a standardized structure.
+
+## Key Commands
+
+
+### 1. cargo new
+
+This command creates a new Rust project with a default structure, including a `Cargo.toml` file for managing dependencies.
+
+```bash
+cargo new my_project
+```
+
+### 2. cargo build
+
+This command compiles your project. It checks for any changes in your code and rebuilds only the necessary parts, which speeds up the process during development.
+
+```bash
+cargo build
+```
+
+To build the project in release mode (optimizing the code for performance):
+
+```bash
+cargo build --release
+```
+
+### 3. cargo run
+
+Once your project is built, you can run the compiled code:
+
+```bash
+cargo run
+```
+
+### 4. cargo test
+
+Rust has built-in support for unit tests. The `cargo test` command runs the tests defined in your project.
+
+
+```bash
+cargo test
+```
+
+This will search for functions marked with `#[test]` and run them automatically.
+
+### 5. cargo update
+
+This command updates the dependencies of your project to the latest compatible versions specified in `Cargo.toml`.
+
+```bash
+cargo update
+```
+
+### 6. **cargo clean**
+
+If you want to remove the compiled artifacts from your project (e.g., to free up space or force a rebuild), you can use the `cargo clean` command:
+
+```bash
+cargo clean
+```
+
+### 7. **cargo install**
+
+This command is used to install Rust-based executables. For example, if you want to install a tool or utility written in Rust, you can use:
+
+```bash
+cargo install <crate_name>
+```
+
+## Cargo.toml: The Configuration File
+
+The `Cargo.toml` file is the configuration file for your Rust project. It contains metadata about your project, such as:
+
+- **Project name, version, and authors**
+- **Dependencies:** External libraries your project needs
+- **Build settings and custom configurations**
+
+```toml
+[package]
+name = "hello_world"
+version = "0.1.0"
+edition = "2018"
+
+[dependencies]
+serde = "1.0"
+```
+
+Cargo will automatically fetch and compile the necessary dependencies when you build your project.
+
+## Crates and the Rust Ecosystem
+
+A "crate" is a package of Rust code. Crates can be libraries or executables, and they are published to [[crates.io](https://crates.io/)](https://crates.io), the official Rust package registry. You can add crates to your project by specifying them in the `Cargo.toml` file.
+
+You can also use `cargo search` to search for crates:
+
+```bash
+cargo search <crate_name>
+```
+
+## Conclusion
+
+Cargo is a powerful tool that streamlines many aspects of Rust development, from managing dependencies to building and testing code. Mastering Cargo is essential for any serious Rust developer, as it simplifies many complex tasks and enhances productivity.
