@@ -381,7 +381,7 @@ fn main() {
 }
 ```
 
-### 2. **Ownership and Functions**
+### Ownership and Functions
 
 When ownership of a value is passed into a function, it is moved to the function's parameters. After the function completes, the value is dropped unless it is explicitly returned.
 
