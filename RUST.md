@@ -194,15 +194,12 @@ cargo search <crate_name>
 
 Cargo is a powerful tool that streamlines many aspects of Rust development, from managing dependencies to building and testing code. Mastering Cargo is essential for any serious Rust developer, as it simplifies many complex tasks and enhances productivity.
 
-Here's a draft for the "Syntax and Variables" page in the Rust wiki:
-
----
 
 # Syntax and Variables
 
-## **Basic Syntax**
+## Basic Syntax
 
-### **Functions**
+### Functions
 
 In Rust, functions are declared using the `fn` keyword. The `main` function is the entry point for every Rust program.
 
@@ -212,7 +209,7 @@ fn main() {
 }
 ```
 
-### 2. **Comments**
+### Comments
 
 Comments in Rust start with `//` for single-line comments. Multi-line comments are wrapped with `/* */`.
 
@@ -225,7 +222,7 @@ multi-line comment
 */
 ```
 
-### 3. **Control Flow**
+### Control Flow
 
 Rust supports typical control flow constructs like `if`, `else`, and `loop`.
 
@@ -267,7 +264,7 @@ println!("The value of x is: {}", x);
 // x = 10;
 ```
 
-### 2. Mutable Variables
+### Mutable Variables
 
 To make a variable mutable, use the `mut` keyword.
 
