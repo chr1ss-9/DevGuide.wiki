@@ -1,3 +1,12 @@
+## Table of Contents
+
+1. [What is Rust? ⛓](#What-is-Rust?-⛓)
+2. [Installing Rust on Windows](#Installing-Rust-on-Windows)
+3. [Cargo](#Cargo-Rusts-Package-Manager-and-Build-System)
+4. [Syntax and Variables](#Syntax-and-Variables)
+5. [Scopes, Ownership, and Borrowing](#Scopes,-Ownership,-and-Borrowing)
+6. [Slices](#Slices)
+
 # What is Rust? ⛓
 
 Rust is a systems programming language focused on **safety** 🦺, **performance** 🏎, and **concurrency** 🔒. It aims to provide memory safety without sacrificing performance, making it ideal for applications that require both speed and reliability, such as operating systems, game engines, and web servers. Rust’s ownership model ensures memory safety at compile time, preventing common bugs like null pointer de-referencing and data races.
@@ -249,7 +258,7 @@ match number {
 }
 ```
 
-## Variables in Rust
+## Variables
 
 Rust has a strong focus on memory safety and ownership, and variables are a key part of this.
 
@@ -359,7 +368,7 @@ fn main() {
 }
 ```
 
-## Ownership in Rust
+## Ownership
 
 Rust's ownership system ensures that memory is managed safely at compile time, preventing issues like memory leaks and data races. The key rules of ownership are:
 
@@ -396,7 +405,7 @@ fn main() {
     // println!("{}", s); // Error: s is no longer valid after the function call
 }
 ```
-## Borrowing in Rust
+## Borrowing
 
 Rust allows you to **borrow** values instead of transferring ownership. Borrowing comes in two forms: **immutable** and **mutable**.
 
@@ -456,7 +465,7 @@ fn main() {
 ---
 
 
-# Slices in Rust
+# Slices
 
 In Rust, **slices** are a view into a contiguous block of elements in a collection, such as an array or a string. Slices allow you to reference a portion of a collection without taking ownership of the underlying data. This makes them a lightweight and efficient way to work with subsets of data.
 
